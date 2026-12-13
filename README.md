@@ -1,2 +1,1 @@
-# optimization
-about optimization codes
+C++ heuristic optimization library for AtCoder Heuristic Contest
